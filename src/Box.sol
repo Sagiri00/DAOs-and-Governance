@@ -7,7 +7,7 @@ import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
 contract Box is Ownable {
     uint256 private s_number;
 
-    constructor() Ownable(msg.sender) {}
+    constructor() Ownable() {}
 
     event NumberChanged(uint256 newNumber);
 
